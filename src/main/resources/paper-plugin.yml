@@ -1,0 +1,7 @@
+main: ua.fiv.veinSmelt.VeinSmelt
+bootstrapper: ua.fiv.veinSmelt.VeinSmeltBootstrap
+name: VeinSmelt
+api-version: '1.21.4'
+version: '1.0-SNAPSHOT'
+
+

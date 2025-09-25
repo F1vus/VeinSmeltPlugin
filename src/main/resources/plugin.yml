@@ -1,0 +1,5 @@
+name: VeinSmelt
+version: '1.0-SNAPSHOT'
+main: ua.fiv.veinSmelt.VeinSmelt
+api-version: '1.21.4'
+load: STARTUP
